@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Kept on this computer only, for now
+SESSION_PROGRESS.md
+server/
+db/
